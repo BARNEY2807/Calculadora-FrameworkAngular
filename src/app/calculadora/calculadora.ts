@@ -95,6 +95,7 @@ export class Calculadora {
   inverterVirgula(): void {
     const { numero } = this.encontrarUltimo();
     if (numero.includes(',')) {
+      console.log('passou');
       return;
     }
     if (!numero) {

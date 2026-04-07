@@ -3,8 +3,6 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
-    "ignoreDeprecations": "6.0",
-    "baseUrl": "./",
     "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
@@ -18,7 +16,6 @@
     "module": "preserve",
     "types": ["vitest/globals", "node"],
     "paths": {
-      "@app/*": ["src/app/*"],
       "@env/*": ["./src/environments/*"]
     },
     "allowJs": true,
