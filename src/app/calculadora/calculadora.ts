@@ -37,6 +37,7 @@ export class Calculadora {
     }
 
     if (valor === ',') {
+      console.log('passou');
       this.inverterVirgula();
       return;
     }
@@ -95,12 +96,12 @@ export class Calculadora {
   inverterVirgula(): void {
     const { numero } = this.encontrarUltimo();
     if (numero.includes(',')) {
-      console.log('passou');
       return;
     }
     if (!numero) {
       this.operacaoAtual += '0';
     }
+    this.operacaoAtual += ',';
   }
 
   isOperador(valor: string): boolean {
