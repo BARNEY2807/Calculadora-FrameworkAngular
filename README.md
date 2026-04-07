@@ -48,7 +48,7 @@ Embora o sistema não tenha sido originalmente planejado para o Vitest, implemen
 
 ```
 Bash
-git clone [https://github.com/BARNEY2807/GeradorClasse.git](https://github.com/BARNEY2807/GeradorClasse.git)
+git clone [https://github.com/BARNEY2807/Calculadora-FrameworkAngular.git]https://github.com/BARNEY2807/Calculadora-FrameworkAngular.git)
 ```
 
 2. **Navegue até a pasta do projeto:**
