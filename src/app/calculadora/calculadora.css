@@ -1,0 +1,8 @@
+.Calculadora {
+  width: 250px;
+  margin: 50px auto;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  background: #202020;
+}

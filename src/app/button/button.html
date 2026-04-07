@@ -1,0 +1,8 @@
+<div class="button">
+  <button
+    (click)="Enviar_valor()"
+    [ngClass]="{ operador: isOperador(), operadorSuperior: isOperadorSuperior() }"
+  >
+    {{ valor }}
+  </button>
+</div>
