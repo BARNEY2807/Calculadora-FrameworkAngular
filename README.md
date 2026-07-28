@@ -1,4 +1,4 @@
-# 🧮 Calculadora Angular - Prática e Arquitetura
+# Calculadora Angular - Prática e Arquitetura
 
 [![Angular](https://img.shields.io/badge/Angular-17+-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.io/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -6,7 +6,7 @@
 
 Este projeto foi desenvolvido com o objetivo principal de consolidar o aprendizado no framework **Angular**, explorando desde a componentização até o gerenciamento de estados e lógica de strings.
 
-## 🎯 Objetivos de Aprendizado
+## Objetivos de Aprendizado
 
 O foco central não foi apenas criar uma ferramenta funcional, mas sim aplicar conceitos de engenharia de software no ecossistema Angular:
 
@@ -14,7 +14,7 @@ O foco central não foi apenas criar uma ferramenta funcional, mas sim aplicar c
 - **Arquitetura Consistente:** Respeito à hierarquia de componentes, garantindo que a comunicação entre pai e filho (`@Input` e `@Output`) fosse feita de forma clara.
 - **Novos Métodos:** Experimentação com comandos e métodos do Angular/TypeScript que eu ainda não havia dominado.
 
-## 🧠 Desafios de Desenvolvimento
+## Desafios de Desenvolvimento
 
 ### 1. Manipulação de Strings e Lógica Matemática
 
@@ -84,4 +84,4 @@ Bash
 npx vitest
 ```
 
-**Desenvolvido por BARNEY2807 como parte da jornada de aprendizado em desenvolvimento Front-End.**
+**Desenvolvido por enricobarni como parte da jornada de aprendizado em desenvolvimento Front-End.**
